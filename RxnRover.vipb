@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2024-12-18 19:08:40" Modified_Date="2026-03-31 12:20:34" Creator="zachc" Comments="" ID="c572aced1bf47149f3099e9daaef06be">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2024-12-18 19:08:40" Modified_Date="2026-09-25 16:05:10" Creator="zachc" Comments="" ID="f6bc82c9c0eb8bb5416045ae80b6c5cb">
   <Library_General_Settings>
     <Package_File_Name>Rxn_Rover_lib_Rxn_Rover</Package_File_Name>
-    <Library_Version>1.5.0.5</Library_Version>
+    <Library_Version>1.6.1.9</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>.</Library_Source_Folder>
     <Library_Output_Folder>..\vipm_package_builds</Library_Output_Folder>
@@ -14,6 +14,8 @@
     <Product_Name>Rxn Rover</Product_Name>
     <Was_Built>true</Was_Built>
     <Target>LabVIEW</Target>
+    <Package_LabVIEW_Save_Version>false</Package_LabVIEW_Save_Version>
+    <LabVIEW_Save_Version/>
   </Library_General_Settings>
   <Advanced_Settings>
     <Package_Dependencies>
@@ -35,22 +37,16 @@
       <Copyright/>
       <Packager>Rxn Rover</Packager>
       <URL>https://github.com/RxnRover/RxnRover</URL>
-      <Release_Notes>**Features**
+      <Release_Notes>**Changed**
 
-- Added logging library and logging messages to portions of the codebase.
-- Log level option was added to user preferences.
-  - **For existing user preference files**, the new entry will be added to the preferences file with a default value of ``INFO`` and a warning will be logged stating that this occurred.
+- Updated minimum size of Active Hardware subUI indicator
 
-**Fixes**
+**Fixed**
 
-- Fixed dynamically loaded class paths to include executable name as directory in the absolute path.
-- Updated standalone EXE build specification to not exclude unused VIs. This ensures that the plugin server LVClasses are still included without unnecessary extra code.
-- Added ``LICENSE.txt`` to be installed alongside the EXE in the standalone EXE build specification.
-- Changed existing plugin error logs to use new logging system.
+- Used v1.5.1 as basis for Active Hardware changes added in v1.6.0. Previously, v1.6.0 was incorrectly based from v1.5.0 instead of v1.5.1.
+- Made subpanel UI indicators be based on minimum front panel size instead of a seemingly arbitrary panel size used before. This triggered minor adjustments in practically all subpanel UI indicator front panels to ensure that minimum sizes would continue to display the indicator panel correctly.
 
-**Known Issues**
-
-- Executable cannot load plugins and should not be used.</Release_Notes>
+</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
@@ -151,9 +147,6 @@
         <Path>.github</Path>
       </Exclusions>
       <Exclusions>
-        <Path>plugins</Path>
-      </Exclusions>
-      <Exclusions>
         <Path>src/build_actions</Path>
       </Exclusions>
       <Exclusions>
@@ -164,6 +157,9 @@
       </Exclusions>
       <Exclusions>
         <Path>RxnRover.lvproj</Path>
+      </Exclusions>
+      <Exclusions>
+        <Path>logs</Path>
       </Exclusions>
       <Place_Folder_Contents>
         <Path/>

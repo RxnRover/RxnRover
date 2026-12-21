@@ -16,15 +16,20 @@
 		<Item Name="Update Window Title.vi" Type="VI" URL="../src/RxnRover/Display VIs/Update Window Title.vi"/>
 	</Item>
 	<Item Name="events" Type="Folder">
+		<Item Name="Analyzer List Updated.vi" Type="VI" URL="../src/RxnRover/events/Analyzer List Updated.vi"/>
+		<Item Name="Analyzer Updated Event.vi" Type="VI" URL="../src/RxnRover/events/Analyzer Updated Event.vi"/>
 		<Item Name="Generate New Log Path Event.vi" Type="VI" URL="../src/RxnRover/Display VIs/Generate New Log Path Event.vi"/>
 		<Item Name="Hardware List Updated.vi" Type="VI" URL="../src/RxnRover/events/Hardware List Updated.vi"/>
 		<Item Name="Hardware Update Event Data.ctl" Type="VI" URL="../src/RxnRover/events/Hardware Update Event Data.ctl"/>
 		<Item Name="Hardware Updated Event.vi" Type="VI" URL="../src/RxnRover/events/Hardware Updated Event.vi"/>
 		<Item Name="Message Received Event.vi" Type="VI" URL="../src/RxnRover/events/Message Received Event.vi"/>
+		<Item Name="New Analyzer Selected Event.vi" Type="VI" URL="../src/RxnRover/events/New Analyzer Selected Event.vi"/>
+		<Item Name="New Analyzer Selected.vi" Type="VI" URL="../src/RxnRover/events/New Analyzer Selected.vi"/>
 		<Item Name="New Hardware Selected Event.vi" Type="VI" URL="../src/RxnRover/events/New Hardware Selected Event.vi"/>
 		<Item Name="New Hardware Selected.vi" Type="VI" URL="../src/RxnRover/events/New Hardware Selected.vi"/>
 		<Item Name="New Log Path Event.vi" Type="VI" URL="../src/RxnRover/events/New Log Path Event.vi"/>
 		<Item Name="New Parameters Event.vi" Type="VI" URL="../src/RxnRover/events/New Parameters Event.vi"/>
+		<Item Name="New Yield Cluster.ctl" Type="VI" URL="../src/RxnRover/events/New Yield Cluster.ctl"/>
 		<Item Name="New Yield Event.vi" Type="VI" URL="../src/RxnRover/events/New Yield Event.vi"/>
 		<Item Name="Process Stopped Cluster.ctl" Type="VI" URL="../src/RxnRover/events/Process Stopped Cluster.ctl"/>
 		<Item Name="Process Stopped Event.vi" Type="VI" URL="../src/RxnRover/events/Process Stopped Event.vi"/>
@@ -55,6 +60,7 @@
 		<Item Name="Plugin Manager.lvlib" Type="Library" URL="../src/RxnRover/Plugin Manager/Plugin Manager.lvlib"/>
 	</Item>
 	<Item Name="Plugin Servers" Type="Folder">
+		<Item Name="Active Hardware.lvclass" Type="LVClass" URL="../src/RxnRover/Plugin Servers/Active Hardware/Active Hardware.lvclass"/>
 		<Item Name="Add Analyzer.vi" Type="VI" URL="../src/RxnRover/Plugin Servers/Add Analyzer.vi"/>
 		<Item Name="Add Hardware.vi" Type="VI" URL="../src/RxnRover/Plugin Servers/Add Hardware.vi"/>
 		<Item Name="Add Optimizer.vi" Type="VI" URL="../src/RxnRover/Plugin Servers/Add Optimizer.vi"/>
@@ -85,6 +91,7 @@
 		<Item Name="Find Subpanel on Page.vi" Type="VI" URL="../src/RxnRover/Sub VIs/Find Subpanel on Page.vi"/>
 		<Item Name="Load Plugin Front Panel.vi" Type="VI" URL="../src/RxnRover/Sub VIs/Load Plugin Front Panel.vi"/>
 		<Item Name="Queue Message.vi" Type="VI" URL="../src/RxnRover/Sub VIs/Queue Message.vi"/>
+		<Item Name="Reorder Analyzers Dialog.vi" Type="VI" URL="../src/RxnRover/Sub VIs/Reorder Analyzers Dialog.vi"/>
 		<Item Name="Save Reaction Rover Data to Experiment File.vi" Type="VI" URL="../src/RxnRover/Sub VIs/Save Reaction Rover Data to Experiment File.vi"/>
 		<Item Name="Split Name and Message.vi" Type="VI" URL="../src/RxnRover/Sub VIs/Split Name and Message.vi"/>
 		<Item Name="test Message Queue.lvlib" Type="Library" URL="../src/RxnRover/Sub VIs/Message Queue/test Message Queue.lvlib"/>
