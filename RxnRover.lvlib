@@ -60,6 +60,7 @@
 		<Item Name="Plugin Manager.lvlib" Type="Library" URL="../src/RxnRover/Plugin Manager/Plugin Manager.lvlib"/>
 	</Item>
 	<Item Name="Plugin Servers" Type="Folder">
+		<Item Name="Active Hardware.lvclass" Type="LVClass" URL="../src/RxnRover/Plugin Servers/Active Hardware/Active Hardware.lvclass"/>
 		<Item Name="Add Analyzer.vi" Type="VI" URL="../src/RxnRover/Plugin Servers/Add Analyzer.vi"/>
 		<Item Name="Add Hardware.vi" Type="VI" URL="../src/RxnRover/Plugin Servers/Add Hardware.vi"/>
 		<Item Name="Add Optimizer.vi" Type="VI" URL="../src/RxnRover/Plugin Servers/Add Optimizer.vi"/>
