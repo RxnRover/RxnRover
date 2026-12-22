@@ -14,9 +14,6 @@
 *.exe
 builds/
 
-# Ignore plugin folder
-plugins/
-
 # Metadata
 *.aliases
 *.lvlps
@@ -47,7 +44,7 @@ venv.bak/
 
 docs/source/_static/api
 logs/
-# plugins/ (do not ignore plugins for the executable)
+plugins/ 
 
 # todo.txt ignores
 **/todo.txt
