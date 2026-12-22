@@ -11,8 +11,11 @@
 *.dylib
 
 # Executables
-# do not ignore executable for this branch *.exe
+*.exe
 builds/
+
+# Ignore plugin folder
+plugins/
 
 # Metadata
 *.aliases
